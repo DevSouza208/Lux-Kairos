@@ -38,7 +38,7 @@
   --brilho-2: var(--brilho-2);
   --radius: 16px;
   --fonte: 'Inter', system-ui, sans-serif;
-  --fonte-display: 'Sora', 'Inter', system-ui, sans-serif;
+  --fonte-display: 'Manrope', 'Inter', system-ui, sans-serif;
 }
 
 :root[data-theme='light'] {
@@ -144,7 +144,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .side-theme { margin-top: auto; }
 .side-foot {
   font-family: var(--fonte-display);
-  font-weight: 700;
+  font-weight: 800;
   font-size: 20px;
   color: var(--texto-45);
 }
@@ -167,12 +167,13 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .topbar-title h1 {
   margin: 0;
   font-family: var(--fonte-display);
-  font-weight: 700;
+  font-weight: 800;
   font-size: 30px;
   letter-spacing: -0.02em;
 }
 .topbar-title p {
   margin: 2px 0 0;
+  font-family: var(--fonte-display);
   color: var(--turquesa-texto);
   font-size: 14px;
   font-weight: 600;
@@ -193,7 +194,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   padding: 7px 16px; border-radius: 999px;
   font-size: 13px; font-weight: 600;
 }
-.view-switch button.active { background: var(--turquesa); color: var(--sobre-turquesa); }
+.view-switch button.active { background: var(--turquesa); color: var(--sobre-turquesa); font-weight: 700; }
 .nav-buttons { display: flex; align-items: center; gap: 6px; }
 .icon-btn {
   width: 36px; height: 36px;
@@ -205,7 +206,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .btn-primary {
   border: none; border-radius: 999px;
   background: var(--turquesa); color: var(--sobre-turquesa);
-  padding: 10px 18px; font-weight: 700; font-size: 14px;
+  padding: 10px 18px; font-weight: 800; font-size: 14px;
   transition: background 0.15s ease, transform 0.15s ease;
 }
 .btn-primary:hover { background: var(--turquesa-hover); transform: translateY(-1px); }
@@ -264,6 +265,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   width: 26px; height: 26px; border-radius: 50%;
   font-size: 13px; font-weight: 600;
 }
+.month-cell.selected .month-daynum { font-weight: 800; }
 .month-cell.today .month-daynum { background: var(--turquesa); color: var(--sobre-turquesa); font-weight: 800; }
 .month-events { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
 .month-event {
@@ -274,7 +276,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   border-left: 3px solid var(--event-color);
   border-radius: 6px;
   padding: 3px 7px;
-  font-size: 11.5px; font-weight: 500;
+  font-size: 11.5px; font-weight: 600;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .month-event:hover { background: color-mix(in srgb, var(--event-color) 30%, transparent); }
@@ -303,12 +305,11 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 }
 .timegrid-dayhead strong {
   font-family: var(--fonte-display);
-  font-weight: 700;
-  font-size: 20px; font-weight: 500; letter-spacing: 0;
+  font-size: 20px; font-weight: 600; letter-spacing: 0;
   color: var(--texto);
   width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%;
 }
-.timegrid-dayhead.today strong { background: var(--turquesa); color: var(--sobre-turquesa); font-weight: 700; }
+.timegrid-dayhead.today strong { background: var(--turquesa); color: var(--sobre-turquesa); font-weight: 800; }
 .timegrid-body {
   flex: 1; overflow-y: auto;
   display: grid;
@@ -342,7 +343,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   color: var(--texto);
   overflow: hidden;
 }
-.timegrid-event strong { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.timegrid-event strong { font-family: var(--fonte-display); font-weight: 700; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .timegrid-event span { font-size: 11px; color: var(--texto-70); }
 
 /* ---------- Painel direito ---------- */
@@ -358,12 +359,12 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 }
 .clock-time {
   font-family: var(--fonte-display);
-  font-size: 56px; font-weight: 700; line-height: 1;
+  font-size: 56px; font-weight: 800; line-height: 1;
   letter-spacing: -0.03em;
   font-variant-numeric: tabular-nums;
 }
-.clock-seconds { font-size: 26px; color: var(--turquesa-texto); }
-.clock-date { margin-top: 10px; font-size: 14px; font-weight: 600; }
+.clock-seconds { font-size: 26px; font-weight: 700; color: var(--turquesa-texto); }
+.clock-date { margin-top: 10px; font-family: var(--fonte-display); font-size: 14px; font-weight: 600; }
 .clock-motto { margin-top: 4px; color: var(--texto-45); font-size: 12.5px; font-style: italic; }
 .today-card { flex: 1; min-height: 0; overflow-y: auto; scrollbar-color: var(--borda) transparent; }
 .today-head {
@@ -373,7 +374,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .today-head h2 {
   margin: 0;
   font-family: var(--fonte-display);
-  font-size: 22px; font-weight: 600; letter-spacing: -0.01em;
+  font-size: 22px; font-weight: 700; letter-spacing: -0.01em;
 }
 .today-count { color: var(--turquesa-texto); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap; }
 .today-empty { color: var(--texto-70); font-size: 14px; line-height: 1.55; }
@@ -391,7 +392,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .today-item:hover { border-color: var(--turquesa); background: var(--turquesa-06); }
 .today-bar { width: 4px; border-radius: 999px; flex-shrink: 0; }
 .today-main { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.today-title { font-weight: 600; font-size: 14.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.today-title { font-family: var(--fonte-display); font-weight: 700; font-size: 14.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .today-meta { color: var(--texto-70); font-size: 12.5px; }
 
 /* ---------- Modal ---------- */
@@ -417,12 +418,12 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .modal-head h2 {
   margin: 0;
   font-family: var(--fonte-display);
-  font-size: 24px; font-weight: 600; letter-spacing: -0.01em;
+  font-size: 24px; font-weight: 700; letter-spacing: -0.01em;
 }
 .field { display: flex; flex-direction: column; gap: 7px; margin-bottom: 16px; }
 .field > span {
   color: var(--texto-70);
-  font-size: 11.5px; font-weight: 700;
+  font-size: 11.5px; font-weight: 600;
   letter-spacing: 0.1em; text-transform: uppercase;
 }
 .field input, .field textarea {

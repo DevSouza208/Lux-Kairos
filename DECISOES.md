@@ -94,3 +94,21 @@ semânticas + `data-theme` no `<html>`:
 - Alternância por botão sol/lua na sidebar; a escolha persiste em
   `localStorage` (`lux-kairos:tema:v1`) e é aplicada antes do CSS carregar
   (script inline no `index.html`), sem flash do tema errado.
+
+---
+
+## 2026-12-22 — Fonte escolhida: Manrope
+
+De cinco opções apresentadas (Sora, Outfit, Space Grotesk, Manrope e
+Plus Jakarta Sans), o Reginaldo escolheu a **Manrope** (opção D): "não é
+gordinha demais, mas também não é fininha, ela é bonita". Achou a Outfit
+elegante, mas foi de Manrope. Sugestão dele: "brincar com o negrito em
+alguns lugares".
+
+- **Manrope** (Google Fonts, pesos 400–800) substitui a Sora como fonte
+  display: títulos, relógio, "Hoje", modal e números do calendário.
+- Hierarquia de pesos: relógio grande e título principal em **800**;
+  títulos de seção/modal e destaques em **700**; subtítulos, labels e
+  números dos dias em **600**; dia de hoje/selecionado em **800**;
+  contador de compromissos em **700**.
+- **Inter** continua na interface/corpo.

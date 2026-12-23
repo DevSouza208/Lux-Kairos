@@ -23,7 +23,7 @@ Pra gerar a versão de produção: `npm run build` (saída em `dist/`).
 
 - **React 18 + Vite** — do zero, sem copiar o Platia.
 - CSS puro com variáveis (sem framework de UI), ícones SVG inline.
-- Tipografia: Sora (títulos, relógio e números) + Inter (interface), via Google Fonts.
+- Tipografia: Manrope (títulos, relógio e números — pesos 600–800 conforme a hierarquia) + Inter (interface), via Google Fonts.
 - Persistência da v1: `localStorage` do navegador.
 
 ## Design — regra 60-30-10
