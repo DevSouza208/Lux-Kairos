@@ -140,3 +140,21 @@ cor do texto, "Kairos" em turquesa) + **καιρός - BY LUX TOOLS** embaixo.
   TOOLS, com o rótulo do período ao lado), símbolo na sidebar no lugar do κ,
   título da aba "Lux.Kairos — o momento certo" e favicon. Nos dois temas:
   no claro, "Lux." vira ébano e o turquesa de texto escurece pra contraste.
+
+---
+
+## 2026-12-23 — Tema escuro aliviado e bordas mais evidentes
+
+Feedback do Reginaldo vendo o app no ar: "dar uma aliviada no preto, tá
+muito estralado, e deixaria as bordas mais evidentes só um pouco".
+
+- A paleta oficial 60-30-10 continua sendo a referência (ébano `#12100D`,
+  marfim `#F7F1E5`, turquesa `#2DD4BF`); o fundo do tema escuro passa a
+  usar uma **derivação aliviada** do ébano: grafite quente `#1C1914`.
+- Superfícies sobem proporcionalmente mantendo a hierarquia:
+  `#26221B` (superfície) e `#322C22` (superfície/hover).
+- Bordas um pouco mais evidentes: `#4A3E2C` (antes `#33291B`), com as
+  variantes suaves em rgba quente de opacidade um pouco maior — só um
+  pouco, sem virar grade chamativa.
+- Tema claro inalterado. Fundo anti-flash do `index.html` acompanhou o
+  novo fundo escuro.

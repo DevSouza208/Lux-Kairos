@@ -37,7 +37,9 @@ Pra gerar a versão de produção: `npm run build` (saída em `dist/`).
 | 30% | Marfim `#F7F1E5` | texto e superfícies claras |
 | 10% | Turquesa `#2DD4BF` | destaques: hoje, selecionado, botão principal |
 
-Derivações escuras quentes (`#1E1A14`, `#33291B`) fazem cards e bordas.
+No tema escuro o fundo usa uma derivação aliviada do ébano — grafite
+quente `#1C1914` (o `#12100D` puro ficou "estralado" demais); superfícies
+`#26221B`/`#322C22` e bordas `#4A3E2C` fazem cards e contornos.
 Layout: sidebar encolhida só com ícones, calendário ao centro e painel
 direito com relógio ao vivo + lista de "hoje".
 
