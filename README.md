@@ -38,12 +38,19 @@ Derivações escuras quentes (`#1E1A14`, `#33291B`) fazem cards e bordas.
 Layout: sidebar encolhida só com ícones, calendário ao centro e painel
 direito com relógio ao vivo + lista de "hoje".
 
+**Modo claro e escuro**: botão sol/lua na sidebar alterna os temas (escuro é
+o padrão da primeira visita; a escolha fica salva no navegador). No claro o
+60-30 inverte — marfim `#F7F1E5` de fundo, ébano `#12100D` como texto e o
+turquesa um pouco mais profundo (`#14B8A6`, texto `#0F766E`) pra manter o
+contraste.
+
 ## O que a v1 faz
 
 - Visões **Mês / Semana / Dia**, navegação anterior/próximo/hoje, tudo em pt-BR.
 - Criar, editar e excluir eventos (título, data, início, fim, categoria, descrição).
   Clique duplo num dia/horário cria; clicar num evento edita.
 - Lista de "hoje" sincronizada com o dia selecionado.
+- Modo claro/escuro com alternância na sidebar e escolha persistida.
 - Eventos de exemplo na primeira abertura (marcados como exemplo, fáceis de apagar).
 
 ## Estrutura

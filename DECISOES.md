@@ -75,3 +75,22 @@ a **tipografia serifada** (Fraunces nos títulos/relógio) e o **dourado**
 - **Sora** (sans moderna, via Google Fonts) nos títulos, relógio, "Hoje",
   modal e números do calendário — nada de serifada.
 - **Inter** continua na interface/corpo.
+
+---
+
+## 2026-12-22 — Turquesa aprovado e modo claro
+
+O Reginaldo viu o turquesa no ar e aprovou ("o azul turquesa ficou legal")
+e pediu **modo claro**. Implementado com os dois temas via variáveis CSS
+semânticas + `data-theme` no `<html>`:
+
+- **Escuro (padrão, primeira visita)**: inalterado — 60% ébano `#12100D`,
+  30% marfim `#F7F1E5`, 10% turquesa `#2DD4BF`.
+- **Claro (60-30 invertido)**: 60% marfim `#F7F1E5` de fundo, superfícies
+  marfim claro `#FFFBF2`, 30% ébano `#12100D` como texto/contraste, 10%
+  turquesa — preenchimento um pouco mais profundo (`#14B8A6`, hover
+  `#2DD4BF`) e turquesa de texto `#0F766E` pra manter contraste sobre o
+  fundo claro.
+- Alternância por botão sol/lua na sidebar; a escolha persiste em
+  `localStorage` (`lux-kairos:tema:v1`) e é aplicada antes do CSS carregar
+  (script inline no `index.html`), sem flash do tema errado.

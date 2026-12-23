@@ -5,7 +5,7 @@ import RightPanel from './components/RightPanel.jsx';
 import EventModal from './components/EventModal.jsx';
 import { DayView, MonthView, WeekView } from './components/CalendarViews.jsx';
 import { addDays, addMonths, rangeLabel, toKey } from './lib/dates.jsx';
-import { loadEvents, newId, saveEvents } from './lib/storage.jsx';
+import { loadEvents, loadTheme, newId, saveEvents, saveTheme } from './lib/storage.jsx';
 
 const VIEWS = [
   { id: 'month', label: 'Mês' },
@@ -19,8 +19,14 @@ export default function App() {
   const [selectedDate, setSelectedDate] = useState(() => new Date());
   const [events, setEvents] = useState(loadEvents);
   const [draft, setDraft] = useState(null);
+  const [theme, setTheme] = useState(loadTheme);
 
   useEffect(() => saveEvents(events), [events]);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    saveTheme(theme);
+  }, [theme]);
 
   const selectedEvents = useMemo(
     () => events.filter((e) => e.date === toKey(selectedDate)),
@@ -84,7 +90,11 @@ export default function App() {
 
   return (
     <div className="app">
-      <Sidebar onNewEvent={() => openNew()} />
+      <Sidebar
+        onNewEvent={() => openNew()}
+        theme={theme}
+        onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
+      />
 
       <main className="calendar-area">
         <header className="topbar">

@@ -1,6 +1,25 @@
 import { addDays, pad, toKey } from './dates.jsx';
 
 const KEY = 'lux-kairos:eventos:v1';
+const THEME_KEY = 'lux-kairos:tema:v1';
+
+// Tema: primeira visita = escuro; a escolha fica salva no navegador.
+// O script inline no index.html lê a mesma chave antes do CSS pra não piscar.
+export function loadTheme() {
+  try {
+    return localStorage.getItem(THEME_KEY) === 'light' ? 'light' : 'dark';
+  } catch {
+    return 'dark';
+  }
+}
+
+export function saveTheme(theme) {
+  try {
+    localStorage.setItem(THEME_KEY, theme);
+  } catch {
+    // armazenamento indisponível: o tema vale só pra esta sessão
+  }
+}
 
 export const CATEGORIES = [
   { id: 'pessoal', label: 'Pessoal', color: '#2DD4BF' },

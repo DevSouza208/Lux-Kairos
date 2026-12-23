@@ -1,7 +1,19 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      // Aplica o tema salvo antes do CSS carregar, pra não piscar.
+      try {
+        if (localStorage.getItem('lux-kairos:tema:v1') === 'light') {
+          document.documentElement.dataset.theme = 'light';
+        }
+      } catch (e) {}
+    </script>
+    <style>
+      html { background: #12100d; }
+      html[data-theme='light'] { background: #f7f1e5; }
+    </style>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Lux Kairos — o momento certo</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
