@@ -1,44 +1,49 @@
-/* Lux Kairos — regra 60-30-10 nos dois temas
-   Escuro (padrão): 60% ébano quente · 30% marfim · 10% turquesa
-   Claro: 60% marfim · 30% ébano (texto/contraste) · 10% turquesa */
-/* Tema escuro aliviado (2026-12-23): fundo grafite quente derivado do
-   ébano #12100D da paleta oficial — preto menos "estralado", bordas
-   um pouco mais evidentes. A paleta 60-30-10 segue sendo a referência. */
+/* Lux Kairos — regra 60-30-10 nos dois temas (redesign 2026-12-23,
+   referência: Lux.Platia). Sai o ébano/marfim quente.
+   Escuro (padrão): 60% azul escuro · 30% azul bem claro quase branco ·
+   10% turquesa. Claro ("amanhecer"): 60% azul clarinho quase branco ·
+   30% azul-marinho (texto) · 10% turquesa mais profundo.
+   Calendário LIMPO, sem foto atrás — a cena artística noturna fica
+   guardada pra futura tela de login (ver DECISOES.md). A pegada
+   artística vem da paleta, de gradientes suaves azul→turquesa e de
+   brilho leve nos destaques. */
 :root,
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --fundo: #1c1914;
-  --superficie: #26221b;
-  --superficie-2: #322c22;
-  --superficie-translucida: rgba(38, 34, 27, 0.72);
-  --superficie-gradiente-fim: rgba(38, 34, 27, 0.55);
-  --borda: #4a3e2c;
-  --borda-suave: rgba(140, 118, 86, 0.38);
-  --borda-mais-suave: rgba(140, 118, 86, 0.28);
-  --borda-forte: rgba(140, 118, 86, 0.55);
-  --texto: #f7f1e5;
-  --texto-70: rgba(247, 241, 229, 0.7);
-  --texto-45: rgba(247, 241, 229, 0.45);
+  --fundo: #0a1628;
+  --superficie: #101e36;
+  --superficie-2: #182b47;
+  --superficie-translucida: rgba(16, 30, 54, 0.78);
+  --superficie-gradiente-fim: rgba(13, 32, 52, 0.62);
+  --borda: #2c476e;
+  --borda-suave: rgba(110, 155, 215, 0.34);
+  --borda-mais-suave: rgba(110, 155, 215, 0.24);
+  --borda-forte: rgba(110, 155, 215, 0.52);
+  --texto: #eaf4ff;
+  --texto-70: rgba(198, 222, 250, 0.74);
+  --texto-45: rgba(172, 203, 238, 0.52);
   --turquesa: #2dd4bf;
   --turquesa-texto: #2dd4bf;
   --turquesa-hover: #5eead4;
-  --sobre-turquesa: #04211c;
-  --turquesa-04: rgba(45, 212, 191, 0.04);
-  --turquesa-06: rgba(45, 212, 191, 0.06);
-  --turquesa-07: rgba(45, 212, 191, 0.07);
-  --turquesa-10: rgba(45, 212, 191, 0.1);
-  --turquesa-borda: rgba(45, 212, 191, 0.35);
-  --turquesa-anel: rgba(45, 212, 191, 0.45);
-  --hover-suave: rgba(247, 241, 229, 0.05);
-  --perigo: #d97b6c;
-  --perigo-borda: rgba(217, 123, 108, 0.5);
-  --perigo-fundo: rgba(217, 123, 108, 0.1);
-  --backdrop: rgba(10, 8, 6, 0.6);
-  --modal-fundo: linear-gradient(165deg, #2a251d, #211d16);
-  --modal-sombra: 0 30px 80px rgba(0, 0, 0, 0.5);
-  --campo-fundo: rgba(0, 0, 0, 0.25);
-  --brilho-1: rgba(45, 212, 191, 0.1);
-  --brilho-2: rgba(45, 212, 191, 0.06);
+  --sobre-turquesa: #03211d;
+  --turquesa-04: rgba(45, 212, 191, 0.05);
+  --turquesa-06: rgba(45, 212, 191, 0.08);
+  --turquesa-07: rgba(45, 212, 191, 0.1);
+  --turquesa-10: rgba(45, 212, 191, 0.13);
+  --turquesa-borda: rgba(45, 212, 191, 0.42);
+  --turquesa-anel: rgba(45, 212, 191, 0.5);
+  --hover-suave: rgba(160, 200, 245, 0.07);
+  --perigo: #f08a7d;
+  --perigo-borda: rgba(240, 138, 125, 0.5);
+  --perigo-fundo: rgba(240, 138, 125, 0.1);
+  --backdrop: rgba(4, 10, 22, 0.66);
+  --modal-fundo: linear-gradient(165deg, #13263f, #0d1c31);
+  --modal-sombra: 0 30px 80px rgba(2, 8, 20, 0.6);
+  --campo-fundo: rgba(6, 16, 32, 0.55);
+  --brilho-1: rgba(45, 212, 191, 0.13);
+  --brilho-2: rgba(56, 130, 246, 0.12);
+  --vidro: blur(14px) saturate(1.25);
+  --sombra-painel: 0 18px 44px rgba(3, 10, 24, 0.38);
   --radius: 16px;
   --fonte: 'Inter', system-ui, sans-serif;
   --fonte-display: 'Manrope', 'Inter', system-ui, sans-serif;
@@ -46,38 +51,40 @@
 
 :root[data-theme='light'] {
   color-scheme: light;
-  --fundo: #f7f1e5;
-  --superficie: #fffbf2;
-  --superficie-2: #efe5d2;
-  --superficie-translucida: rgba(255, 251, 242, 0.72);
-  --superficie-gradiente-fim: rgba(255, 251, 242, 0.55);
-  --borda: #ddd0b6;
-  --borda-suave: rgba(196, 175, 138, 0.55);
-  --borda-mais-suave: rgba(196, 175, 138, 0.45);
-  --borda-forte: rgba(196, 175, 138, 0.75);
-  --texto: #12100d;
-  --texto-70: rgba(18, 16, 13, 0.68);
-  --texto-45: rgba(18, 16, 13, 0.48);
-  --turquesa: #14b8a6;
+  --fundo: #eef5fc;
+  --superficie: #ffffff;
+  --superficie-2: #e1edf9;
+  --superficie-translucida: rgba(255, 255, 255, 0.82);
+  --superficie-gradiente-fim: rgba(226, 240, 252, 0.7);
+  --borda: #bcd3ec;
+  --borda-suave: rgba(120, 165, 215, 0.5);
+  --borda-mais-suave: rgba(120, 165, 215, 0.38);
+  --borda-forte: rgba(100, 150, 205, 0.68);
+  --texto: #0c1e38;
+  --texto-70: rgba(24, 52, 92, 0.72);
+  --texto-45: rgba(38, 72, 120, 0.52);
+  --turquesa: #0d9488;
   --turquesa-texto: #0f766e;
-  --turquesa-hover: #2dd4bf;
-  --sobre-turquesa: #04211c;
-  --turquesa-04: rgba(20, 184, 166, 0.08);
-  --turquesa-06: rgba(20, 184, 166, 0.1);
-  --turquesa-07: rgba(20, 184, 166, 0.12);
-  --turquesa-10: rgba(20, 184, 166, 0.14);
-  --turquesa-borda: rgba(13, 148, 136, 0.45);
+  --turquesa-hover: #14b8a6;
+  --sobre-turquesa: #ecfdf9;
+  --turquesa-04: rgba(13, 148, 136, 0.07);
+  --turquesa-06: rgba(13, 148, 136, 0.1);
+  --turquesa-07: rgba(13, 148, 136, 0.12);
+  --turquesa-10: rgba(13, 148, 136, 0.15);
+  --turquesa-borda: rgba(13, 148, 136, 0.5);
   --turquesa-anel: rgba(13, 148, 136, 0.55);
-  --hover-suave: rgba(18, 16, 13, 0.04);
-  --perigo: #b84a3a;
-  --perigo-borda: rgba(184, 74, 58, 0.5);
-  --perigo-fundo: rgba(184, 74, 58, 0.1);
-  --backdrop: rgba(58, 46, 30, 0.45);
-  --modal-fundo: linear-gradient(165deg, #fffef9, #fbf3e2);
-  --modal-sombra: 0 30px 80px rgba(84, 66, 38, 0.28);
-  --campo-fundo: rgba(255, 255, 255, 0.8);
-  --brilho-1: rgba(45, 212, 191, 0.16);
-  --brilho-2: var(--turquesa-10);
+  --hover-suave: rgba(30, 90, 170, 0.06);
+  --perigo: #c2412f;
+  --perigo-borda: rgba(194, 65, 47, 0.5);
+  --perigo-fundo: rgba(194, 65, 47, 0.09);
+  --backdrop: rgba(18, 42, 78, 0.42);
+  --modal-fundo: linear-gradient(165deg, #ffffff, #eef6fd);
+  --modal-sombra: 0 30px 80px rgba(24, 60, 110, 0.26);
+  --campo-fundo: rgba(255, 255, 255, 0.9);
+  --brilho-1: rgba(45, 212, 191, 0.2);
+  --brilho-2: rgba(96, 165, 250, 0.18);
+  --vidro: blur(14px) saturate(1.15);
+  --sombra-painel: 0 18px 44px rgba(30, 80, 150, 0.12);
 }
 
 * { box-sizing: border-box; }
@@ -89,7 +96,7 @@ body {
   background:
     radial-gradient(1100px 600px at 85% -10%, var(--brilho-1), transparent 60%),
     radial-gradient(900px 700px at -10% 110%, var(--brilho-2), transparent 55%),
-    var(--fundo);
+    linear-gradient(165deg, var(--fundo), var(--fundo));
   color: var(--texto);
   font-family: var(--fonte);
   -webkit-font-smoothing: antialiased;
@@ -120,13 +127,17 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   background: linear-gradient(180deg, var(--superficie), var(--superficie-translucida));
   border: 1px solid var(--borda);
   border-radius: 20px;
+  backdrop-filter: var(--vidro);
+  box-shadow: var(--sombra-painel);
 }
 .brand { color: var(--turquesa-texto); display: grid; place-items: center; }
 .side-new {
   width: 42px; height: 42px;
   display: grid; place-items: center;
   border: none; border-radius: 14px;
-  background: var(--turquesa); color: var(--sobre-turquesa);
+  background: linear-gradient(140deg, var(--turquesa-hover), var(--turquesa));
+  color: var(--sobre-turquesa);
+  box-shadow: 0 8px 22px var(--turquesa-10);
   transition: transform 0.15s ease, background 0.15s ease;
 }
 .side-new:hover { background: var(--turquesa-hover); transform: translateY(-1px); }
@@ -204,9 +215,10 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .view-switch {
   display: flex;
   padding: 4px;
-  background: var(--superficie);
+  background: var(--superficie-translucida);
   border: 1px solid var(--borda);
   border-radius: 999px;
+  backdrop-filter: var(--vidro);
 }
 .view-switch button {
   border: none; background: transparent;
@@ -220,12 +232,15 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   width: 36px; height: 36px;
   display: grid; place-items: center;
   border: 1px solid var(--borda); border-radius: 12px;
-  background: var(--superficie); color: var(--texto);
+  background: var(--superficie-translucida); color: var(--texto);
+  backdrop-filter: var(--vidro);
 }
 .icon-btn:hover { border-color: var(--turquesa); color: var(--turquesa-texto); }
 .btn-primary {
   border: none; border-radius: 999px;
-  background: var(--turquesa); color: var(--sobre-turquesa);
+  background: linear-gradient(140deg, var(--turquesa-hover), var(--turquesa));
+  color: var(--sobre-turquesa);
+  box-shadow: 0 10px 26px var(--turquesa-10);
   padding: 10px 18px; font-weight: 800; font-size: 14px;
   transition: background 0.15s ease, transform 0.15s ease;
 }
@@ -248,10 +263,12 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .month {
   flex: 1; min-height: 0;
   display: flex; flex-direction: column;
-  background: var(--superficie-translucida);
+  background: linear-gradient(170deg, var(--superficie-translucida), var(--superficie-gradiente-fim));
   border: 1px solid var(--borda);
   border-radius: var(--radius);
   overflow: hidden;
+  backdrop-filter: var(--vidro);
+  box-shadow: var(--sombra-painel);
 }
 .month-weekdays {
   display: grid; grid-template-columns: repeat(7, 1fr);
@@ -307,10 +324,12 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .timegrid {
   flex: 1; min-height: 0;
   display: flex; flex-direction: column;
-  background: var(--superficie-translucida);
+  background: linear-gradient(170deg, var(--superficie-translucida), var(--superficie-gradiente-fim));
   border: 1px solid var(--borda);
   border-radius: var(--radius);
   overflow: hidden;
+  backdrop-filter: var(--vidro);
+  box-shadow: var(--sombra-painel);
 }
 .timegrid-head {
   display: grid;
@@ -372,10 +391,12 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   min-height: 0;
 }
 .clock-card, .today-card {
-  background: linear-gradient(160deg, var(--superficie), var(--superficie-gradiente-fim));
+  background: linear-gradient(160deg, var(--superficie-translucida), var(--superficie-gradiente-fim));
   border: 1px solid var(--borda);
   border-radius: var(--radius);
   padding: 22px;
+  backdrop-filter: var(--vidro);
+  box-shadow: var(--sombra-painel);
 }
 .clock-time {
   font-family: var(--fonte-display);

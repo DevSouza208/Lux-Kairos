@@ -31,23 +31,28 @@ Pra gerar a versão de produção: `npm run build` (saída em `dist/`).
 
 ## Design — regra 60-30-10
 
+Redesign de 2026-12-23 na pegada do Lux.Platia: azul escuro, azul bem
+claro quase branco e turquesa de destaque (saiu o ébano/marfim quente).
+
 | Papel | Cor | Uso |
 |---|---|---|
-| 60% | Ébano quente `#12100D` | fundo |
-| 30% | Marfim `#F7F1E5` | texto e superfícies claras |
+| 60% | Azul escuro `#0A1628` | fundo |
+| 30% | Azul bem claro `#EAF4FF` | texto e superfícies claras |
 | 10% | Turquesa `#2DD4BF` | destaques: hoje, selecionado, botão principal |
 
-No tema escuro o fundo usa uma derivação aliviada do ébano — grafite
-quente `#1C1914` (o `#12100D` puro ficou "estralado" demais); superfícies
-`#26221B`/`#322C22` e bordas `#4A3E2C` fazem cards e contornos.
+Tema escuro: painéis azul-marinho translúcidos com blur (vidro),
+superfícies `#101E36`/`#182B47`, bordas azuladas `#2C476E`, gradientes
+suaves azul→turquesa e brilho leve nos destaques. Calendário limpo, sem
+foto atrás — a cena artística noturna gerada pro projeto fica guardada
+pra futura tela de login.
 Layout: sidebar encolhida só com ícones, calendário ao centro e painel
 direito com relógio ao vivo + lista de "hoje".
 
 **Modo claro e escuro**: botão sol/lua na sidebar alterna os temas (escuro é
-o padrão da primeira visita; a escolha fica salva no navegador). No claro o
-60-30 inverte — marfim `#F7F1E5` de fundo, ébano `#12100D` como texto e o
-turquesa um pouco mais profundo (`#14B8A6`, texto `#0F766E`) pra manter o
-contraste.
+o padrão da primeira visita; a escolha fica salva no navegador). O claro é o
+"amanhecer" da mesma paleta — fundo azul clarinho `#EEF5FC`, texto
+azul-marinho `#0C1E38` e turquesa mais profundo (`#0D9488`, texto
+`#0F766E`) pra manter o contraste.
 
 ## O que a v1 faz
 

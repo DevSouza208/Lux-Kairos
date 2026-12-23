@@ -23,10 +23,10 @@ export function saveTheme(theme) {
 
 export const CATEGORIES = [
   { id: 'pessoal', label: 'Pessoal', color: '#2DD4BF' },
-  { id: 'trabalho', label: 'Trabalho', color: '#D08C60' },
-  { id: 'saude', label: 'Saúde', color: '#8FAE8B' },
-  { id: 'social', label: 'Social', color: '#B08CC6' },
-  { id: 'foco', label: 'Foco', color: '#7FA3B8' },
+  { id: 'trabalho', label: 'Trabalho', color: '#818CF8' },
+  { id: 'saude', label: 'Saúde', color: '#34D399' },
+  { id: 'social', label: 'Social', color: '#C084FC' },
+  { id: 'foco', label: 'Foco', color: '#38BDF8' },
 ];
 
 export const categoryOf = (id) => CATEGORIES.find((c) => c.id === id) || CATEGORIES[0];

@@ -158,3 +158,30 @@ muito estralado, e deixaria as bordas mais evidentes só um pouco".
   pouco, sem virar grade chamativa.
 - Tema claro inalterado. Fundo anti-flash do `index.html` acompanhou o
   novo fundo escuro.
+
+---
+
+## 2026-12-23 — Redesign azul/turquesa (pegada do Platia)
+
+Vendo o Lux.Platia ao lado do Kairos, o Reginaldo pediu a mesma pegada
+artística: **azul escuro (60), azul bem claro quase branco (30) e turquesa
+como destaque (10)**. Sai a paleta quente ébano/marfim (inclusive a
+derivação aliviada do mesmo dia).
+
+- **Tema escuro**: fundo azul-marinho `#0A1628`, superfícies
+  `#101E36`/`#182B47` translúcidas com blur (vidro), bordas azuladas um
+  pouco evidentes `#2C476E`, texto azul bem claro quase branco `#EAF4FF`,
+  turquesa `#2DD4BF` só nos destaques. Gradientes suaves azul→turquesa e
+  brilho leve nos botões/destaques.
+- **Tema claro ("amanhecer")**: fundo azul clarinho `#EEF5FC`, superfícies
+  brancas/azuladas, texto azul-marinho `#0C1E38`, turquesa mais profundo
+  (`#0D9488`, texto `#0F766E`) pra contraste.
+- **Categorias** reajustadas pra harmonizar: Pessoal turquesa `#2DD4BF`,
+  Trabalho índigo `#818CF8`, Saúde verde-água `#34D399`, Social violeta
+  `#C084FC`, Foco céu `#38BDF8`.
+- **A cena artística noturna** (vale azul, aurora turquesa, lua e relógio
+  de sol, gerada nessa noite) **NÃO vai no calendário** — correção do
+  Reginaldo: foto atrás deixaria o calendário carregado demais. A arte
+  fica guardada em `logo/` pra **futura tela de login**, quando ela
+  existir. O calendário fica limpo; a pegada artística vem da paleta e
+  dos detalhes sutis.
