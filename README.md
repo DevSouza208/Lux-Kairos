@@ -36,7 +36,7 @@ claro quase branco e turquesa de destaque (saiu o ébano/marfim quente).
 
 | Papel | Cor | Uso |
 |---|---|---|
-| 60% | Azul escuro `#0A1628` | fundo |
+| 60% | Azul escuro `#060D18` | fundo |
 | 30% | Azul bem claro `#EAF4FF` | texto e superfícies claras |
 | 10% | Turquesa `#2DD4BF` | destaques: hoje, selecionado, botão principal |
 

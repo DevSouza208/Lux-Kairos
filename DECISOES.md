@@ -185,3 +185,63 @@ derivação aliviada do mesmo dia).
   fica guardada em `logo/` pra **futura tela de login**, quando ela
   existir. O calendário fica limpo; a pegada artística vem da paleta e
   dos detalhes sutis.
+
+---
+
+## 2026-12-23 — Estudo de UI/UX e refinamento de design
+
+Pedido do Reginaldo: estudar bastante UI/UX, experiência e sentimento ao
+ver a tela, e fazer um design bom. Sentimento-alvo do Kairos: **calma,
+clareza e "momento certo"** — a mesma alma acolhedora do Platia, sem foto
+atrás do calendário (foto só no login futuro).
+
+### Princípios estudados (fontes)
+- **Hierarquia e densidade em calendários**: cor com parcimônia, hierarquia
+  tipográfica, destaque sutil de hoje/selecionado, respiro pra não
+  sobrecarregar (Digital Thrive, guia de calendar UI).
+- **Escalas, não valores soltos**: espaçamento 4/8pt, escala tipográfica,
+  hierarquia por peso/cor antes de tamanho (Refactoring UI; guias de
+  hierarquia visual/Gestalt — proximidade, uma ação primária por tela).
+- **Dark mode bem feito**: fundo não-preto, elevação por luminosidade
+  (superfície mais alta = mais clara), texto off-white, acento mais claro/
+  menos saturado, contraste WCAG AA 4.5:1 texto e 3:1 componentes/foco.
+- **Glassmorphism com moderação**: vidro precisa de tint opaco o bastante
+  pra contraste determinístico (0.65–0.85), blur contido (8–20px), poucos
+  painéis, fallback opaco sem backdrop-filter.
+- **Microinterações**: feedback em 150–250ms, ease-out na entrada, saída
+  mais rápida, animar transform/opacity, respeitar prefers-reduced-motion.
+- **Cor e emoção**: azul = calma, confiança, estabilidade; turquesa como
+  acento vivo pontual. Excesso de azul esfria — respiro e luz equilibram.
+- **Estado vazio acolhedor**: informa, encanta e guia, com uma ação clara
+  — nunca beco sem saída nem cara de erro.
+- **Foco visível**: :focus-visible com anel de 2px e contraste 3:1+.
+
+### O que foi aplicado
+- **Hierarquia do topo**: marca menor (24px) e o período (ex.: DEZEMBRO DE
+  2026) virou protagonista (20px, texto principal) — o olho lê "onde estou
+  no tempo" antes da marca. Uma ação primária turquesa por tela.
+- **Respiro**: gaps/paddings principais na escala 4/8pt (tokens --esp-*),
+  layout com 24px de margem/gap.
+- **Contraste**: texto terciário estava em ~3.7:1 (escuro) e ~2.7:1
+  (claro), abaixo do AA; subiu pra ≥4.5:1 nos dois temas.
+- **Vidro moderado**: tint mais opaco (0.86/0.88), blur 14→10px, fallback
+  opaco via @supports.
+- **Calendário**: fim de semana com véu sutil, dias fora do mês sem apagar
+  os eventos (só o número esmaece), chips de evento maiores/legíveis
+  (12px, tabular-nums no horário).
+- **Relógio com presença sem gritar**: 56→48px, segundos 22px.
+- **Estado vazio do "Hoje"**: caixa tracejada acolhedora com ação clara.
+- **Movimento**: tokens de duração/easing, press feedback (scale .97),
+  modal entra em 240ms ease-out, prefers-reduced-motion respeitado.
+- **Acessibilidade**: foco com anel duplo, alvos da sidebar 44px,
+  ::selection turquesa.
+
+Fontes principais: digitalthriveai.com (calendar UI), skillopedia.ai
+(Refactoring UI), dpopstudio.co e zetavise.com (dark mode/glass),
+builtux.com (microinterações), teanso.com (psicologia da cor),
+uxdictionary.io (estados vazios), overlayqa.com (foco/WCAG).
+- **Azul-noite (feedback do Reginaldo)**: o azul `#0A1628` estava "azul
+  demais". Fundo e painéis escurecidos e dessaturados pra um azul-noite
+  quase neutro — fundo `#060D18`, superfícies `#0B1524`/`#111F33`, bordas
+  mais discretas `#1D3049`, brilhos de fundo reduzidos. O turquesa fica
+  como único destaque vivo da tela. Tema claro inalterado.

@@ -32,6 +32,7 @@ export function MonthView({ cursor, selectedDate, events, onSelectDay, onEditEve
             day.getMonth() !== cursor.getMonth() ? 'outside' : '',
             isSameDay(day, today) ? 'today' : '',
             isSameDay(day, selectedDate) ? 'selected' : '',
+            day.getDay() === 0 || day.getDay() === 6 ? 'weekend' : '',
           ].join(' ');
           return (
             <div
