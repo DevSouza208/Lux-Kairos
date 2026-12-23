@@ -1,4 +1,5 @@
 import React from 'react';
+import { LOGO_KAIROS } from '../lib/logo.jsx';
 const Icon = ({ d, extra }) => (
   <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
     <path d={d} />
@@ -65,7 +66,9 @@ export default function Sidebar({ onNewEvent, theme, onToggleTheme }) {
       >
         {isDark ? <SunIcon /> : <MoonIcon />}
       </button>
-      <div className="side-foot" title="Lux Kairos — καιρός, o momento certo">κ</div>
+      <div className="side-foot" title="Lux.Kairos — καιρός, o momento certo">
+        <img className="side-logo" src={LOGO_KAIROS} alt="Lux.Kairos" width="36" height="36" />
+      </div>
     </nav>
   );
 }

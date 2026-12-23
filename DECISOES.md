@@ -112,3 +112,31 @@ alguns lugares".
   números dos dias em **600**; dia de hoje/selecionado em **800**;
   contador de compromissos em **700**.
 - **Inter** continua na interface/corpo.
+
+---
+
+## 2026-12-23 — Logo escolhida e padrão Lux.Nome
+
+O Reginaldo apresentou as logos irmãs (Lux.Platia e Lux.Axia) e pediu a do
+Kairos na mesma família: símbolo glossy turquesa + **Lux.Kairos** ("Lux." na
+cor do texto, "Kairos" em turquesa) + **καιρός - BY LUX TOOLS** embaixo.
+
+- As versões geradas pela Muse foram rejeitadas por ele — primeiro as de
+  linha (SVG), depois as glossy com **bolinha/esfera** ("o problema acho que
+  é essa bolinha") e as de **lâminas** ("isso aí não tem nada a ver").
+- A logo final é a gerada pelo **Gemini** e escolhida por ele ("usa esse
+  mesmo"): **K turquesa de fita entrelaçada com estrela de quatro pontas no
+  centro**, no gradiente petróleo → turquesa da paleta.
+- Arquivos: símbolo transparente 512px (fundo branco removido e recortado)
+  e favicon 256px (símbolo sobre ébano `#12100D` arredondado).
+- Nota técnica: a logo vai **embutida como data URI** no código
+  (`src/lib/logo.jsx`, WebP 256px com transparência, ~15 kB; favicon PNG
+  64px embutido no `index.html`), porque o push pro GitHub via conector só
+  aceita arquivos de texto UTF-8 — binário não sobe. A fonte da verdade no
+  repo é o data URI; o PNG 512 e o favicon 256 ficam guardados fora do
+  repo, na pasta `logo/` local (no `.gitignore`), junto do original do
+  Gemini.
+- Aplicação no app: lockup no topo (símbolo + Lux.Kairos + καιρός - BY LUX
+  TOOLS, com o rótulo do período ao lado), símbolo na sidebar no lugar do κ,
+  título da aba "Lux.Kairos — o momento certo" e favicon. Nos dois temas:
+  no claro, "Lux." vira ébano e o turquesa de texto escurece pra contraste.

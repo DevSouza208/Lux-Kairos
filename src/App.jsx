@@ -6,6 +6,7 @@ import EventModal from './components/EventModal.jsx';
 import { DayView, MonthView, WeekView } from './components/CalendarViews.jsx';
 import { addDays, addMonths, rangeLabel, toKey } from './lib/dates.jsx';
 import { loadEvents, loadTheme, newId, saveEvents, saveTheme } from './lib/storage.jsx';
+import { LOGO_KAIROS } from './lib/logo.jsx';
 
 const VIEWS = [
   { id: 'month', label: 'Mês' },
@@ -99,8 +100,14 @@ export default function App() {
       <main className="calendar-area">
         <header className="topbar">
           <div className="topbar-title">
-            <h1>Lux Kairos</h1>
-            <p>{rangeLabel(view, cursor)}</p>
+            <div className="brand-lockup">
+              <img className="brand-logo" src={LOGO_KAIROS} alt="" width="54" height="54" />
+              <div className="brand-text">
+                <h1>Lux.<span className="brand-accent">Kairos</span></h1>
+                <p className="brand-sub"><span className="brand-accent">καιρός</span> - BY LUX TOOLS</p>
+              </div>
+            </div>
+            <p className="range-label">{rangeLabel(view, cursor)}</p>
           </div>
           <div className="topbar-actions">
             <div className="view-switch" role="tablist" aria-label="Visão do calendário">

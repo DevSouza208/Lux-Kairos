@@ -1,6 +1,6 @@
-# Lux Kairos
+# Lux.Kairos
 
-> καιρός — o momento certo.
+> καιρός - BY LUX TOOLS — o momento certo.
 
 Calendário da suíte **Lux** (Logic, Platia, Axia), complementar ao Axia e
 pensado pra ser embutido nos outros apps da suíte. A ideia central: administrar
@@ -23,6 +23,9 @@ Pra gerar a versão de produção: `npm run build` (saída em `dist/`).
 
 - **React 18 + Vite** — do zero, sem copiar o Platia.
 - CSS puro com variáveis (sem framework de UI), ícones SVG inline.
+- Logo: K turquesa de fita com estrela no centro, embutida como data URI
+  em `src/lib/logo.jsx` (WebP transparente; favicon embutido no
+  `index.html`), no padrão Lux.Nome da família (Lux.Platia, Lux.Axia).
 - Tipografia: Manrope (títulos, relógio e números — pesos 600–800 conforme a hierarquia) + Inter (interface), via Google Fonts.
 - Persistência da v1: `localStorage` do navegador.
 
