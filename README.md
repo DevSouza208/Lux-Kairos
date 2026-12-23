@@ -23,16 +23,16 @@ Pra gerar a versão de produção: `npm run build` (saída em `dist/`).
 
 - **React 18 + Vite** — do zero, sem copiar o Platia.
 - CSS puro com variáveis (sem framework de UI), ícones SVG inline.
-- Tipografia: Fraunces (títulos e relógio) + Inter (interface), via Google Fonts.
+- Tipografia: Sora (títulos, relógio e números) + Inter (interface), via Google Fonts.
 - Persistência da v1: `localStorage` do navegador.
 
-## Design — regra 60-30-10, paleta B1
+## Design — regra 60-30-10
 
 | Papel | Cor | Uso |
 |---|---|---|
 | 60% | Ébano quente `#12100D` | fundo |
 | 30% | Marfim `#F7F1E5` | texto e superfícies claras |
-| 10% | Ouro velho `#C9A227` | destaques: hoje, selecionado, botão principal |
+| 10% | Turquesa `#2DD4BF` | destaques: hoje, selecionado, botão principal |
 
 Derivações escuras quentes (`#1E1A14`, `#33291B`) fazem cards e bordas.
 Layout: sidebar encolhida só com ícones, calendário ao centro e painel
@@ -52,7 +52,7 @@ direito com relógio ao vivo + lista de "hoje".
 src/
   components/   Sidebar, CalendarViews (mês/semana/dia), RightPanel, EventModal
   lib/          dates.jsx (datas pt-BR), storage.jsx (persistência e categorias)
-  styles/       app.css (variáveis da paleta B1)
+  styles/       app.css (variáveis da paleta)
 ```
 
 ## Próximos passos

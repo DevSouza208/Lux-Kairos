@@ -3,7 +3,7 @@ import { addDays, pad, toKey } from './dates.jsx';
 const KEY = 'lux-kairos:eventos:v1';
 
 export const CATEGORIES = [
-  { id: 'pessoal', label: 'Pessoal', color: '#C9A227' },
+  { id: 'pessoal', label: 'Pessoal', color: '#2DD4BF' },
   { id: 'trabalho', label: 'Trabalho', color: '#D08C60' },
   { id: 'saude', label: 'Saúde', color: '#8FAE8B' },
   { id: 'social', label: 'Social', color: '#B08CC6' },

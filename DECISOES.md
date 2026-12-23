@@ -53,3 +53,25 @@ Reginaldo. Segue o padrão grego/latim da casa: matriz **Lux**, suíte
   (Recomendação registrada: já multiusuário, pra não refazer a base depois.)
 - **Backend**: seguir o padrão Lux — Cloudflare Pages + D1 (e R2 se precisar),
   repo próprio, `*.pages.dev` — quando sair do `localStorage`.
+
+---
+
+## 2026-12-22 — Feedback visual da v1: turquesa e nova tipografia
+
+Ao ver a v1 no ar (lux-kairos.pages.dev), o Reginaldo rejeitou duas coisas:
+a **tipografia serifada** (Fraunces nos títulos/relógio) e o **dourado**
+("o dourado não casou com o app"), sugerindo **turquesa** no lugar.
+
+### Nova paleta (60-30-10 mantido)
+- 60% — ébano quente `#12100D` (fundo, inalterado)
+- 30% — marfim `#F7F1E5` (texto/superfícies claras, inalterado)
+- 10% — **turquesa `#2DD4BF`** (destaques: hoje, selecionado, botão
+  principal, segundos do relógio), substituindo o ouro velho `#C9A227`.
+  Hover/realce claro: `#5EEAD4`. Texto sobre o turquesa: `#04211C`
+  (verde-petróleo bem escuro, contraste alto nos botões e pílulas).
+- A categoria "Pessoal", que usava o dourado, passou a usar o turquesa.
+
+### Nova tipografia
+- **Sora** (sans moderna, via Google Fonts) nos títulos, relógio, "Hoje",
+  modal e números do calendário — nada de serifada.
+- **Inter** continua na interface/corpo.

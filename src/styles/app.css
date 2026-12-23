@@ -1,5 +1,5 @@
 /* Lux Kairos — paleta B1, regra 60-30-10
-   60% ébano quente · 30% marfim · 10% ouro velho */
+   60% ébano quente · 30% marfim · 10% turquesa */
 :root {
   --ebano: #12100d;
   --ebano-2: #1e1a14;
@@ -8,12 +8,12 @@
   --marfim: #f7f1e5;
   --marfim-70: rgba(247, 241, 229, 0.7);
   --marfim-45: rgba(247, 241, 229, 0.45);
-  --ouro: #c9a227;
-  --ouro-claro: #e3c04a;
+  --turquesa: #2dd4bf;
+  --turquesa-claro: #5eead4;
   --perigo: #d97b6c;
   --radius: 16px;
   --fonte: 'Inter', system-ui, sans-serif;
-  --fonte-display: 'Fraunces', Georgia, serif;
+  --fonte-display: 'Sora', 'Inter', system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -23,8 +23,8 @@ html, body, #root { height: 100%; }
 body {
   margin: 0;
   background:
-    radial-gradient(1100px 600px at 85% -10%, rgba(201, 162, 39, 0.09), transparent 60%),
-    radial-gradient(900px 700px at -10% 110%, rgba(201, 162, 39, 0.05), transparent 55%),
+    radial-gradient(1100px 600px at 85% -10%, rgba(45, 212, 191, 0.09), transparent 60%),
+    radial-gradient(900px 700px at -10% 110%, rgba(45, 212, 191, 0.05), transparent 55%),
     var(--ebano);
   color: var(--marfim);
   font-family: var(--fonte);
@@ -33,7 +33,7 @@ body {
 
 button { font-family: inherit; cursor: pointer; }
 button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:focus-visible {
-  outline: 2px solid var(--ouro);
+  outline: 2px solid var(--turquesa);
   outline-offset: 2px;
 }
 
@@ -56,15 +56,15 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   border: 1px solid var(--borda);
   border-radius: 20px;
 }
-.brand { color: var(--ouro); display: grid; place-items: center; }
+.brand { color: var(--turquesa); display: grid; place-items: center; }
 .side-new {
   width: 42px; height: 42px;
   display: grid; place-items: center;
   border: none; border-radius: 14px;
-  background: var(--ouro); color: #241a00;
+  background: var(--turquesa); color: #04211c;
   transition: transform 0.15s ease, background 0.15s ease;
 }
-.side-new:hover { background: var(--ouro-claro); transform: translateY(-1px); }
+.side-new:hover { background: var(--turquesa-claro); transform: translateY(-1px); }
 .side-items { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
 .side-item {
   width: 42px; height: 42px;
@@ -75,13 +75,14 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 }
 .side-item:hover { color: var(--marfim); background: var(--ebano-3); }
 .side-item.active {
-  color: var(--ouro);
-  background: rgba(201, 162, 39, 0.1);
-  border-color: rgba(201, 162, 39, 0.35);
+  color: var(--turquesa);
+  background: rgba(45, 212, 191, 0.1);
+  border-color: rgba(45, 212, 191, 0.35);
 }
 .side-foot {
   margin-top: auto;
   font-family: var(--fonte-display);
+  font-weight: 700;
   font-size: 20px;
   color: var(--marfim-45);
 }
@@ -104,13 +105,13 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .topbar-title h1 {
   margin: 0;
   font-family: var(--fonte-display);
-  font-weight: 500;
+  font-weight: 700;
   font-size: 30px;
-  letter-spacing: 0.01em;
+  letter-spacing: -0.02em;
 }
 .topbar-title p {
   margin: 2px 0 0;
-  color: var(--ouro);
+  color: var(--turquesa);
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -130,7 +131,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   padding: 7px 16px; border-radius: 999px;
   font-size: 13px; font-weight: 600;
 }
-.view-switch button.active { background: var(--ouro); color: #241a00; }
+.view-switch button.active { background: var(--turquesa); color: #04211c; }
 .nav-buttons { display: flex; align-items: center; gap: 6px; }
 .icon-btn {
   width: 36px; height: 36px;
@@ -138,20 +139,20 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   border: 1px solid var(--borda); border-radius: 12px;
   background: var(--ebano-2); color: var(--marfim);
 }
-.icon-btn:hover { border-color: var(--ouro); color: var(--ouro); }
+.icon-btn:hover { border-color: var(--turquesa); color: var(--turquesa); }
 .btn-primary {
   border: none; border-radius: 999px;
-  background: var(--ouro); color: #241a00;
+  background: var(--turquesa); color: #04211c;
   padding: 10px 18px; font-weight: 700; font-size: 14px;
   transition: background 0.15s ease, transform 0.15s ease;
 }
-.btn-primary:hover { background: var(--ouro-claro); transform: translateY(-1px); }
+.btn-primary:hover { background: var(--turquesa-claro); transform: translateY(-1px); }
 .btn-ghost {
   border: 1px solid var(--borda); border-radius: 999px;
   background: transparent; color: var(--marfim);
   padding: 8px 16px; font-weight: 600; font-size: 13px;
 }
-.btn-ghost:hover { border-color: var(--ouro); color: var(--ouro); }
+.btn-ghost:hover { border-color: var(--turquesa); color: var(--turquesa); }
 .btn-danger {
   border: 1px solid rgba(217, 123, 108, 0.5); border-radius: 999px;
   background: transparent; color: var(--perigo);
@@ -194,16 +195,17 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .month-cell:nth-child(7n + 1) { border-left: none; }
 .month-cell:hover { background: rgba(247, 241, 229, 0.03); }
 .month-cell.outside { opacity: 0.38; }
-.month-cell.selected { background: rgba(201, 162, 39, 0.07); box-shadow: inset 0 0 0 1px rgba(201, 162, 39, 0.45); }
+.month-cell.selected { background: rgba(45, 212, 191, 0.07); box-shadow: inset 0 0 0 1px rgba(45, 212, 191, 0.45); }
 .month-daynum {
+  font-family: var(--fonte-display);
   display: inline-grid; place-items: center;
   width: 26px; height: 26px; border-radius: 50%;
   font-size: 13px; font-weight: 600;
 }
-.month-cell.today .month-daynum { background: var(--ouro); color: #241a00; font-weight: 800; }
+.month-cell.today .month-daynum { background: var(--turquesa); color: #04211c; font-weight: 800; }
 .month-events { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
 .month-event {
-  --event-color: var(--ouro);
+  --event-color: var(--turquesa);
   border: none; text-align: left;
   background: color-mix(in srgb, var(--event-color) 18%, transparent);
   color: var(--marfim);
@@ -239,11 +241,12 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 }
 .timegrid-dayhead strong {
   font-family: var(--fonte-display);
+  font-weight: 700;
   font-size: 20px; font-weight: 500; letter-spacing: 0;
   color: var(--marfim);
   width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%;
 }
-.timegrid-dayhead.today strong { background: var(--ouro); color: #241a00; font-weight: 700; }
+.timegrid-dayhead.today strong { background: var(--turquesa); color: #04211c; font-weight: 700; }
 .timegrid-body {
   flex: 1; overflow-y: auto;
   display: grid;
@@ -260,13 +263,13 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   position: relative;
   border-left: 1px solid rgba(51, 41, 27, 0.65);
 }
-.timegrid-col.today { background: rgba(201, 162, 39, 0.04); }
+.timegrid-col.today { background: rgba(45, 212, 191, 0.04); }
 .timegrid-line {
   position: absolute; left: 0; right: 0;
   border-top: 1px solid rgba(51, 41, 27, 0.55);
 }
 .timegrid-event {
-  --event-color: var(--ouro);
+  --event-color: var(--turquesa);
   position: absolute; left: 6px; right: 6px;
   display: flex; flex-direction: column; align-items: flex-start; gap: 1px;
   border: none; text-align: left;
@@ -293,10 +296,11 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 }
 .clock-time {
   font-family: var(--fonte-display);
-  font-size: 56px; font-weight: 500; line-height: 1;
-  letter-spacing: 0.01em;
+  font-size: 56px; font-weight: 700; line-height: 1;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
 }
-.clock-seconds { font-size: 26px; color: var(--ouro); }
+.clock-seconds { font-size: 26px; color: var(--turquesa); }
 .clock-date { margin-top: 10px; font-size: 14px; font-weight: 600; }
 .clock-motto { margin-top: 4px; color: var(--marfim-45); font-size: 12.5px; font-style: italic; }
 .today-card { flex: 1; min-height: 0; overflow-y: auto; scrollbar-color: var(--borda) transparent; }
@@ -307,9 +311,9 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .today-head h2 {
   margin: 0;
   font-family: var(--fonte-display);
-  font-size: 22px; font-weight: 500;
+  font-size: 22px; font-weight: 600; letter-spacing: -0.01em;
 }
-.today-count { color: var(--ouro); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap; }
+.today-count { color: var(--turquesa); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap; }
 .today-empty { color: var(--marfim-70); font-size: 14px; line-height: 1.55; }
 .today-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
 .today-item {
@@ -322,7 +326,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   color: var(--marfim); text-align: left;
   transition: border-color 0.15s ease, background 0.15s ease;
 }
-.today-item:hover { border-color: var(--ouro); background: rgba(201, 162, 39, 0.06); }
+.today-item:hover { border-color: var(--turquesa); background: rgba(45, 212, 191, 0.06); }
 .today-bar { width: 4px; border-radius: 999px; flex-shrink: 0; }
 .today-main { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .today-title { font-weight: 600; font-size: 14.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -351,7 +355,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
 .modal-head h2 {
   margin: 0;
   font-family: var(--fonte-display);
-  font-size: 24px; font-weight: 500;
+  font-size: 24px; font-weight: 600; letter-spacing: -0.01em;
 }
 .field { display: flex; flex-direction: column; gap: 7px; margin-bottom: 16px; }
 .field > span {
@@ -368,11 +372,11 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, .month-cell:f
   font-family: inherit; font-size: 14.5px;
   color-scheme: dark;
 }
-.field input:focus, .field textarea:focus { border-color: var(--ouro); outline: none; }
+.field input:focus, .field textarea:focus { border-color: var(--turquesa); outline: none; }
 .field-row { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 12px; }
 .category-row { display: flex; flex-wrap: wrap; gap: 8px; }
 .category-chip {
-  --chip-color: var(--ouro);
+  --chip-color: var(--turquesa);
   display: inline-flex; align-items: center; gap: 7px;
   border: 1px solid var(--borda);
   background: transparent; color: var(--marfim-70);
