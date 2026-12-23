@@ -245,3 +245,36 @@ uxdictionary.io (estados vazios), overlayqa.com (foco/WCAG).
   quase neutro — fundo `#060D18`, superfícies `#0B1524`/`#111F33`, bordas
   mais discretas `#1D3049`, brilhos de fundo reduzidos. O turquesa fica
   como único destaque vivo da tela. Tema claro inalterado.
+
+---
+
+## 2026-12-23 — Azul dessaturado: conforto, organização, ordem, paz
+
+Feedback do Reginaldo sobre o azul-noite recém-aplicado: "esse azul tá
+muito caneta estourada, não tá casando com o turquesa. Faz dar um
+sentimento de conforto, organização, ordem, paz".
+
+Diagnóstico: o azul estava saturado/vibrante demais (azul de caneta,
+~60% de saturação no fundo) e brigava com o turquesa — dois vivos
+competindo. Correção: dessaturar fundo/painéis/bordas pra um
+slate/navy profundo e calmo; o turquesa vira o **único elemento vivo**
+da tela — é isso que casa os dois.
+
+- **Tema escuro**: fundo `#060D18` → **`#0D1219`** (saturação ~60%→32%),
+  superfícies `#0B1524`/`#111F33` → **`#141B24`/`#1C2531`**, bordas
+  `#1D3049` → **`#2A3542`** (suaves em slate rgba), texto `#EAF4FF` →
+  **`#EDF2F7`** (branco frio calmo; secundários slate claros), brilhos
+  radiais contidos (turquesa 0.09→0.05, azul virou slate 0.05), vidro
+  saturate 1.2→1.05. Turquesa `#2DD4BF` inalterado, agora sozinho no
+  papel de vivo.
+- **Categorias dessaturadas** pra não competir: Trabalho `#818CF8` →
+  `#8A94C7`, Saúde `#34D399` → `#5FBFA3`, Social `#C084FC` → `#B49ACB`,
+  Foco `#38BDF8` → `#6FA8C9`. Pessoal segue turquesa.
+- **Tema claro** na mesma direção: fundo `#EEF5FC` → **`#F2F5F8`**,
+  superfície-2 `#E6EBF0`, bordas `#CBD5DF`, texto `#0C1E38` →
+  **`#1B2735`** (slate escuro), brilhos suavizados, vidro saturate 1.0.
+- **Contraste WCAG AA conferido por cálculo**: escuro — texto 13.7–16.7:1,
+  secundário 6.6–7.6:1, terciário 4.8–5.4:1, turquesa 8.3–10.1:1;
+  claro — texto 12.6–15.1:1, secundário 5.4–6.1:1, terciário 5.0–5.8:1,
+  turquesa-texto 4.6–5.5:1. Tudo ≥4.5:1.
+- Anti-flash do `index.html` acompanhou (`#0D1219` / `#F2F5F8`).

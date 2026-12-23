@@ -7,43 +7,47 @@
    guardada pra futura tela de login (ver DECISOES.md). A pegada
    artística vem da paleta, de gradientes suaves azul→turquesa e de
    brilho leve nos destaques. */
+/* Ajuste 2026-12-23 (feedback "caneta estourada"): o azul estava
+   saturado/vibrante e competia com o turquesa. Agora o fundo/painéis são
+   um slate/navy dessaturado e calmo (conforto, organização, ordem, paz)
+   e o turquesa é o ÚNICO elemento vivo da tela. */
 :root,
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --fundo: #060d18;
-  --superficie: #0b1524;
-  --superficie-2: #111f33;
-  --superficie-translucida: rgba(11, 21, 36, 0.88);
-  --superficie-gradiente-fim: rgba(8, 16, 28, 0.66);
-  --borda: #1d3049;
-  --borda-suave: rgba(96, 130, 175, 0.26);
-  --borda-mais-suave: rgba(96, 130, 175, 0.18);
-  --borda-forte: rgba(96, 130, 175, 0.4);
-  --texto: #eaf4ff;
-  --texto-70: rgba(198, 222, 250, 0.74);
-  --texto-45: rgba(172, 203, 238, 0.68);
+  --fundo: #0d1219;
+  --superficie: #141b24;
+  --superficie-2: #1c2531;
+  --superficie-translucida: rgba(20, 27, 36, 0.88);
+  --superficie-gradiente-fim: rgba(15, 21, 29, 0.66);
+  --borda: #2a3542;
+  --borda-suave: rgba(130, 145, 165, 0.24);
+  --borda-mais-suave: rgba(130, 145, 165, 0.16);
+  --borda-forte: rgba(130, 145, 165, 0.38);
+  --texto: #edf2f7;
+  --texto-70: rgba(203, 213, 224, 0.76);
+  --texto-45: rgba(178, 190, 204, 0.7);
   --turquesa: #2dd4bf;
   --turquesa-texto: #2dd4bf;
   --turquesa-hover: #5eead4;
   --sobre-turquesa: #03211d;
-  --turquesa-04: rgba(45, 212, 191, 0.05);
-  --turquesa-06: rgba(45, 212, 191, 0.08);
-  --turquesa-07: rgba(45, 212, 191, 0.1);
-  --turquesa-10: rgba(45, 212, 191, 0.13);
-  --turquesa-borda: rgba(45, 212, 191, 0.42);
-  --turquesa-anel: rgba(45, 212, 191, 0.5);
-  --hover-suave: rgba(150, 185, 225, 0.06);
-  --perigo: #f08a7d;
-  --perigo-borda: rgba(240, 138, 125, 0.5);
-  --perigo-fundo: rgba(240, 138, 125, 0.1);
-  --backdrop: rgba(2, 6, 14, 0.7);
-  --modal-fundo: linear-gradient(165deg, #0e1a2c, #081221);
-  --modal-sombra: 0 30px 80px rgba(2, 8, 20, 0.6);
-  --campo-fundo: rgba(4, 10, 20, 0.6);
-  --brilho-1: rgba(45, 212, 191, 0.09);
-  --brilho-2: rgba(56, 110, 190, 0.07);
-  --vidro: blur(10px) saturate(1.2);
-  --sombra-painel: 0 18px 44px rgba(3, 10, 24, 0.38);
+  --turquesa-04: rgba(45, 212, 191, 0.04);
+  --turquesa-06: rgba(45, 212, 191, 0.06);
+  --turquesa-07: rgba(45, 212, 191, 0.08);
+  --turquesa-10: rgba(45, 212, 191, 0.11);
+  --turquesa-borda: rgba(45, 212, 191, 0.38);
+  --turquesa-anel: rgba(45, 212, 191, 0.45);
+  --hover-suave: rgba(165, 180, 198, 0.06);
+  --perigo: #e79a8d;
+  --perigo-borda: rgba(231, 154, 141, 0.45);
+  --perigo-fundo: rgba(231, 154, 141, 0.09);
+  --backdrop: rgba(4, 7, 11, 0.7);
+  --modal-fundo: linear-gradient(165deg, #161e28, #0f151d);
+  --modal-sombra: 0 30px 80px rgba(2, 5, 9, 0.6);
+  --campo-fundo: rgba(10, 14, 19, 0.6);
+  --brilho-1: rgba(45, 212, 191, 0.05);
+  --brilho-2: rgba(100, 120, 145, 0.05);
+  --vidro: blur(10px) saturate(1.05);
+  --sombra-painel: 0 18px 44px rgba(2, 5, 9, 0.38);
   --radius: 16px;
   --radius-sm: 12px;
   --radius-lg: 20px;
@@ -56,42 +60,43 @@
   --fonte-display: 'Manrope', 'Inter', system-ui, sans-serif;
 }
 
+/* Claro na mesma direção: slate clarinho dessaturado, calmo. */
 :root[data-theme='light'] {
   color-scheme: light;
-  --fundo: #eef5fc;
+  --fundo: #f2f5f8;
   --superficie: #ffffff;
-  --superficie-2: #e1edf9;
-  --superficie-translucida: rgba(255, 255, 255, 0.88);
-  --superficie-gradiente-fim: rgba(226, 240, 252, 0.7);
-  --borda: #bcd3ec;
-  --borda-suave: rgba(120, 165, 215, 0.5);
-  --borda-mais-suave: rgba(120, 165, 215, 0.38);
-  --borda-forte: rgba(100, 150, 205, 0.68);
-  --texto: #0c1e38;
-  --texto-70: rgba(24, 52, 92, 0.72);
-  --texto-45: rgba(24, 52, 92, 0.68);
+  --superficie-2: #e6ebf0;
+  --superficie-translucida: rgba(255, 255, 255, 0.9);
+  --superficie-gradiente-fim: rgba(232, 238, 244, 0.7);
+  --borda: #cbd5df;
+  --borda-suave: rgba(110, 128, 148, 0.42);
+  --borda-mais-suave: rgba(110, 128, 148, 0.3);
+  --borda-forte: rgba(95, 114, 134, 0.58);
+  --texto: #1b2735;
+  --texto-70: rgba(51, 65, 80, 0.82);
+  --texto-45: rgba(61, 76, 94, 0.85);
   --turquesa: #0d9488;
   --turquesa-texto: #0f766e;
   --turquesa-hover: #14b8a6;
   --sobre-turquesa: #ecfdf9;
-  --turquesa-04: rgba(13, 148, 136, 0.07);
-  --turquesa-06: rgba(13, 148, 136, 0.1);
-  --turquesa-07: rgba(13, 148, 136, 0.12);
-  --turquesa-10: rgba(13, 148, 136, 0.15);
-  --turquesa-borda: rgba(13, 148, 136, 0.5);
-  --turquesa-anel: rgba(13, 148, 136, 0.55);
-  --hover-suave: rgba(30, 90, 170, 0.06);
-  --perigo: #c2412f;
-  --perigo-borda: rgba(194, 65, 47, 0.5);
-  --perigo-fundo: rgba(194, 65, 47, 0.09);
-  --backdrop: rgba(18, 42, 78, 0.42);
-  --modal-fundo: linear-gradient(165deg, #ffffff, #eef6fd);
-  --modal-sombra: 0 30px 80px rgba(24, 60, 110, 0.26);
+  --turquesa-04: rgba(13, 148, 136, 0.06);
+  --turquesa-06: rgba(13, 148, 136, 0.08);
+  --turquesa-07: rgba(13, 148, 136, 0.1);
+  --turquesa-10: rgba(13, 148, 136, 0.13);
+  --turquesa-borda: rgba(13, 148, 136, 0.45);
+  --turquesa-anel: rgba(13, 148, 136, 0.5);
+  --hover-suave: rgba(71, 85, 105, 0.06);
+  --perigo: #b94a3a;
+  --perigo-borda: rgba(185, 74, 58, 0.45);
+  --perigo-fundo: rgba(185, 74, 58, 0.08);
+  --backdrop: rgba(30, 41, 54, 0.42);
+  --modal-fundo: linear-gradient(165deg, #ffffff, #f4f7fa);
+  --modal-sombra: 0 30px 80px rgba(51, 65, 85, 0.22);
   --campo-fundo: rgba(255, 255, 255, 0.9);
-  --brilho-1: rgba(45, 212, 191, 0.2);
-  --brilho-2: rgba(96, 165, 250, 0.18);
-  --vidro: blur(10px) saturate(1.1);
-  --sombra-painel: 0 18px 44px rgba(30, 80, 150, 0.12);
+  --brilho-1: rgba(45, 212, 191, 0.12);
+  --brilho-2: rgba(148, 168, 190, 0.14);
+  --vidro: blur(10px) saturate(1);
+  --sombra-painel: 0 18px 44px rgba(51, 65, 85, 0.1);
 }
 
 * { box-sizing: border-box; }

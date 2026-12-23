@@ -31,18 +31,20 @@ Pra gerar a versão de produção: `npm run build` (saída em `dist/`).
 
 ## Design — regra 60-30-10
 
-Redesign de 2026-12-23 na pegada do Lux.Platia: azul escuro, azul bem
-claro quase branco e turquesa de destaque (saiu o ébano/marfim quente).
+Redesign de 2026-12-23 na pegada do Lux.Platia, ajustado no mesmo dia:
+slate/navy dessaturado e calmo (conforto, organização, ordem, paz),
+branco frio e turquesa como único destaque vivo — o azul saturado
+"caneta estourada" brigava com o turquesa.
 
 | Papel | Cor | Uso |
 |---|---|---|
-| 60% | Azul escuro `#060D18` | fundo |
-| 30% | Azul bem claro `#EAF4FF` | texto e superfícies claras |
+| 60% | Slate/navy calmo `#0D1219` | fundo |
+| 30% | Branco frio `#EDF2F7` | texto e superfícies claras |
 | 10% | Turquesa `#2DD4BF` | destaques: hoje, selecionado, botão principal |
 
-Tema escuro: painéis azul-marinho translúcidos com blur (vidro),
-superfícies `#101E36`/`#182B47`, bordas azuladas `#2C476E`, gradientes
-suaves azul→turquesa e brilho leve nos destaques. Calendário limpo, sem
+Tema escuro: painéis slate translúcidos com blur (vidro), superfícies
+`#141B24`/`#1C2531`, bordas slate `#2A3542`, brilho turquesa bem contido
+nos destaques. Calendário limpo, sem
 foto atrás — a cena artística noturna gerada pro projeto fica guardada
 pra futura tela de login.
 Layout: sidebar encolhida só com ícones, calendário ao centro e painel
@@ -50,8 +52,8 @@ direito com relógio ao vivo + lista de "hoje".
 
 **Modo claro e escuro**: botão sol/lua na sidebar alterna os temas (escuro é
 o padrão da primeira visita; a escolha fica salva no navegador). O claro é o
-"amanhecer" da mesma paleta — fundo azul clarinho `#EEF5FC`, texto
-azul-marinho `#0C1E38` e turquesa mais profundo (`#0D9488`, texto
+"amanhecer" da mesma paleta — fundo slate clarinho `#F2F5F8`, texto
+slate escuro `#1B2735` e turquesa mais profundo (`#0D9488`, texto
 `#0F766E`) pra manter o contraste.
 
 ## O que a v1 faz
